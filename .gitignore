@@ -1,0 +1,21 @@
+﻿# Rahasia / API keys
+.env
+.env.*
+!.env.example
+
+# Python / uv
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+
+# Data lokal, arsip & hasil uji pribadi
+01_bahan_mentah/*
+02_kelola_konten/*
+arsip_video/*
+!01_bahan_mentah/.gitkeep
+!02_kelola_konten/.gitkeep
+
+# Sistem operasi
+.DS_Store
+Thumbs.db

@@ -1,0 +1,151 @@
+{
+  "versi_skema": 1,
+  "sumber": "src/audit_konsistensi.py",
+  "episode": {
+    "folder": "2026-12-27_jeda-yang-jujur",
+    "naskah": "01_naskah.md",
+    "episode_id": "NP-2026-002",
+    "judul": "Jeda yang Jujur",
+    "format": "9:16",
+    "rubrik": "CATATAN MALAM",
+    "mode_subtitle": "bersih",
+    "metadata": {
+      "episode_id": "NP-2026-002",
+      "judul": "Jeda yang Jujur",
+      "format": "9:16",
+      "rubrik": "CATATAN MALAM",
+      "mode_subtitle": "bersih"
+    },
+    "masalah_metadata": [],
+    "temuan_perlu_cek": [],
+    "status_naskah": "siap",
+    "peringatan": [],
+    "metrik": {
+      "jumlah_paragraf": 7,
+      "jumlah_kalimat": 30,
+      "jumlah_kata": 407,
+      "jumlah_kata_unik": 228,
+      "jumlah_karakter": 2868,
+      "jumlah_karakter_tanpa_spasi": 2456,
+      "rata_kata_per_kalimat": 13.6,
+      "rata_kalimat_per_paragraf": 4.3,
+      "estimasi_baca_detik": 122,
+      "jumlah_tag_jeda": 7,
+      "kalimat_pembuka": "Ada percakapan yang tidak selesai karena tidak ada yang berani diam.",
+      "kalimat_penutup": "Jika malam ini kita belajar satu hal, biarlah itu: tidak semua ruang harus segera diisi, dan tidak semua jawaban harus lahir sebelum pertanyaannya selesai didengar.",
+      "kata_kunci": [
+        {
+          "kata": "diam",
+          "jumlah": 5
+        },
+        {
+          "kata": "jeda",
+          "jumlah": 5
+        },
+        {
+          "kata": "percakapan",
+          "jumlah": 4
+        },
+        {
+          "kata": "ruang",
+          "jumlah": 4
+        },
+        {
+          "kata": "selesai",
+          "jumlah": 4
+        },
+        {
+          "kata": "berarti",
+          "jumlah": 3
+        }
+      ],
+      "sidik_konten": "7fd10eef898c2db5d795f94713b6f5914b5ed14e37bde8f4eaacc77c5150a8f0",
+      "selisih_dari_median_kata_persen": -6.3
+    }
+  },
+  "lintas_episode": {
+    "posisi_episode": {
+      "episode_id_ganda_dengan": [],
+      "judul_ganda_dengan": [],
+      "konten_identik_dengan": [],
+      "kemiripan_tertinggi": {
+        "episode_lain": "2026-12-20_batas-akal",
+        "kemiripan_leksikal": 0.182,
+        "kata_bersama": 61,
+        "kalimat_sama": 0
+      },
+      "jumlah_kalimat_berulang": 0
+    },
+    "ringkasan": {
+      "jumlah_episode": 2,
+      "jumlah_siap": 1,
+      "jumlah_perlu_revisi": 1,
+      "jumlah_galat": 0,
+      "jumlah_peringatan": 1,
+      "distribusi_format": {
+        "9:16": 2
+      },
+      "distribusi_rubrik": {
+        "CATATAN MALAM": 2
+      },
+      "distribusi_mode_subtitle": {
+        "bersih": 2
+      },
+      "episode_id_ganda": [],
+      "judul_ganda": [],
+      "konten_identik": [],
+      "jumlah_kalimat_berulang": 0,
+      "statistik_kata": {
+        "min": 407,
+        "maks": 462,
+        "median": 434.5,
+        "rata_rata": 434.5
+      },
+      "statistik_kalimat": {
+        "min": 30,
+        "maks": 31,
+        "median": 30.5,
+        "rata_rata": 30.5
+      },
+      "pola_episode_id": {
+        "pola": "^NP-\\d{4}-\\d{3}$",
+        "cocok": 2,
+        "tidak_cocok": 0
+      },
+      "catatan": []
+    },
+    "pasangan_terkait": [
+      {
+        "a": "2026-12-20_batas-akal",
+        "b": "2026-12-27_jeda-yang-jujur",
+        "kemiripan_leksikal": 0.182,
+        "kata_bersama": 61,
+        "contoh_kata_bersama": [
+          "belajar",
+          "berkata",
+          "berpura-pura",
+          "berputar",
+          "besok",
+          "cukup",
+          "dipakai",
+          "diri",
+          "habis",
+          "jarang",
+          "jawaban",
+          "jujur",
+          "kalimat",
+          "kalimatnya",
+          "kecil",
+          "keputusan",
+          "kesalahan",
+          "ketidaktahuan",
+          "lama",
+          "makan"
+        ],
+        "kalimat_sama": 0
+      }
+    ],
+    "kalimat_berulang_terkait": [],
+    "galat_naskah": []
+  }
+}

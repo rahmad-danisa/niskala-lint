@@ -1,0 +1,8 @@
+[project]
+name = "niskala-putra"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "pandas>=2.2",
+    "streamlit>=1.40",
+]
